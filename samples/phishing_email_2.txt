@@ -1,0 +1,15 @@
+From: alerts@paypa1-security.net
+To: finance@example.com
+Subject: PayPal Payment Failure
+
+Dear Customer,
+
+A recent payment could not be processed.
+
+To avoid service interruption, confirm your account information immediately:
+
+http://paypa1-security.net/verify
+
+Failure to respond may result in account limitations.
+
+PayPal Billing Department

@@ -1,0 +1,13 @@
+
+From: notifications@linkedin.com
+To: haritha@example.com
+Subject: New Connection Request
+
+Hello Haritha,
+
+You have received a new connection request on LinkedIn.
+
+To review and respond to this request, please visit your LinkedIn account.
+
+Thank you,
+LinkedIn Team

@@ -1,0 +1,50 @@
+							PHISHING EMAIL DETECTION & AWARENESS SYSTEM
+Objective:
+
+The objective of this project is to identify phishing emails, analyze their characteristics, classify them based on risk level, and provide awareness guidelines to help users recognize and avoid phishing attacks.
+
+Tools Used:
+
+Microsoft Word
+Text Editor (Notepad)
+GitHub
+Sample Email Dataset
+
+Email Samples Collected:
+
+Safe Emails-2
+Suspicious Email-1
+Phishing Emails-2
+
+Analysis Methodology
+Each email was examined for
+1.Sender legitimacy
+2.Domain authenticity
+3.Suspicious links
+4.Urgency indicators
+5.Credential requests
+6.Social engineering techniques
+
+Findings:
+
+Category-Count
+Safe-2
+Suspicious-1
+Phishing-2
+
+Common Phishing Indicators:
+1.Fake domains
+2.Urgent language
+3.Account suspension threats
+4.Credential requests
+5.Lookalike websites
+
+Recommendations:
+1.Verify sender domains
+2.Check URLs carefully
+3.Enable MFA
+4.Avoid clicking suspicious links
+5.Report phishing attempts
+
+Conclusion:
+The project successfully analyzed multiple email samples and demonstrated how phishing attacks use impersonation and social engineering techniques. Proper awareness can significantly reduce phishing risks.

@@ -1,0 +1,180 @@
+PHISHING EMAIL DETECTION & AWARENESS SYSTEM
+
+EMAIL ANALYSIS REPORT
+
+=================================================
+EMAIL CLASSIFICATION SUMMARY
+============================
+
+| Email                  | Classification | Risk Level | Reason                               |
+| ---------------------- | -------------- | ---------- | ------------------------------------ |
+| safe_email_1.txt       | Safe           | Low        | Legitimate LinkedIn domain           |
+| safe_email_2.txt       | Safe           | Low        | Legitimate Zoom domain               |
+| suspicious_email_1.txt | Suspicious     | Medium     | Gmail sender pretending to be Amazon |
+| phishing_email_1.txt   | Phishing       | High       | Fake Microsoft domain                |
+| phishing_email_2.txt   | Phishing       | High       | Fake PayPal domain                   |
+
+=================================================
+DETAILED EMAIL ANALYSIS
+=======================
+
+EMAIL 1: safe_email_1.txt
+
+Sender:
+[notifications@linkedin.com](mailto:notifications@linkedin.com)
+
+Receiver:
+[haritha@example.com](mailto:haritha@example.com)
+
+Subject:
+New Connection Request
+
+Classification:
+SAFE
+
+Indicators Observed:
+• Legitimate LinkedIn domain (linkedin.com)
+• Professional language and formatting
+• No urgent or threatening statements
+• No suspicious links
+• Purpose matches normal LinkedIn functionality
+
+Risk Level:
+Low
+
+Reason:
+The sender domain is legitimate and the email follows normal business communication practices. No phishing indicators were identified.
+
+---
+
+EMAIL 2: safe_email_2.txt
+
+Sender:
+[support@zoom.us](mailto:support@zoom.us)
+
+Receiver:
+[student@example.com](mailto:student@example.com)
+
+Subject:
+Meeting Reminder
+
+Classification:
+SAFE
+
+Indicators Observed:
+• Official Zoom domain (zoom.us)
+• Informational message only
+• No request for credentials
+• No suspicious links
+• Professional tone
+
+Risk Level:
+Low
+
+Reason:
+This email appears to be a standard meeting reminder from a legitimate service provider.
+
+---
+
+EMAIL 3: suspicious_email_1.txt
+
+Sender:
+[amazon-support-team@gmail.com](mailto:amazon-support-team@gmail.com)
+
+Receiver:
+[customer@example.com](mailto:customer@example.com)
+
+Subject:
+Verify Your Amazon Account
+
+Classification:
+SUSPICIOUS
+
+Indicators Observed:
+• Uses Gmail instead of official Amazon domain
+• Requests account verification
+• Contains unfamiliar verification link
+• Creates concern about account restrictions
+
+Risk Level:
+Medium
+
+Reason:
+Although the email claims to be from Amazon, it uses a Gmail address rather than an official Amazon domain. This mismatch is a common phishing indicator.
+
+---
+
+EMAIL 4: phishing_email_1.txt
+
+Sender:
+[security@micr0soft-verification.com](mailto:security@micr0soft-verification.com)
+
+Receiver:
+[employee@example.com](mailto:employee@example.com)
+
+Subject:
+URGENT - Microsoft Account Locked
+
+Classification:
+PHISHING
+
+Indicators Observed:
+• Fake domain uses "micr0soft" instead of "microsoft"
+• Urgent language designed to create panic
+• Threat of account suspension
+• Requests immediate action
+• Suspicious login URL
+
+Risk Level:
+High
+
+Reason:
+The sender impersonates Microsoft using a lookalike domain. The email uses fear and urgency to trick users into revealing credentials.
+
+---
+
+EMAIL 5: phishing_email_2.txt
+
+Sender:
+[alerts@paypa1-security.net](mailto:alerts@paypa1-security.net)
+
+Receiver:
+[finance@example.com](mailto:finance@example.com)
+
+Subject:
+PayPal Payment Failure
+
+Classification:
+PHISHING
+
+Indicators Observed:
+• Fake PayPal domain uses "paypa1" instead of "paypal"
+• Suspicious verification link
+• Requests account confirmation
+• Creates urgency regarding payments
+• Attempts to steal login credentials
+
+Risk Level:
+High
+
+Reason:
+The sender impersonates PayPal using a deceptive domain name. The objective is likely credential theft through a fake login page.
+
+=================================================
+USER AWARENESS GUIDELINES
+=========================
+
+1. Always verify the sender's email domain.
+2. Be cautious of urgent or threatening messages.
+3. Hover over links before clicking them.
+4. Never share passwords through email.
+5. Verify suspicious requests directly with the organization.
+6. Report suspected phishing emails to security teams.
+7. Check for spelling mistakes and unusual domains.
+8. Enable multi-factor authentication whenever possible.
+
+=================================================
+CONCLUSION
+==========
+
+Five email samples were analyzed and classified as Safe, Suspicious, or Phishing. Common phishing techniques observed include domain spoofing, urgency tactics, impersonation of trusted brands, and malicious links. Users should verify sender information, inspect links carefully, and avoid interacting with suspicious emails.

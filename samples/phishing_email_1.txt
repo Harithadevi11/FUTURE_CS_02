@@ -1,0 +1,15 @@
+From: security@micr0soft-verification.com
+To: employee@example.com
+Subject: URGENT - Microsoft Account Locked
+
+Dear User,
+
+Your Microsoft account has been locked due to suspicious activity.
+
+Please verify your identity immediately:
+
+http://micr0soft-verification.com/login
+
+Failure to act within 24 hours will result in permanent account suspension.
+
+Microsoft Security Tea

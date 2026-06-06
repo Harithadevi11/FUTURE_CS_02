@@ -1,0 +1,13 @@
+
+From: support@zoom.us
+To: student@example.com
+Subject: Meeting Reminder
+
+Hello,
+
+This is a reminder for your scheduled Zoom meeting tomorrow at 10:00 AM.
+
+Please join using your registered Zoom account.
+
+Regards,
+Zoom Support Team

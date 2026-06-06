@@ -1,0 +1,16 @@
+From: amazon-support-team@gmail.com
+To: customer@example.com
+Subject: Verify Your Amazon Account
+
+Dear Customer,
+
+We detected unusual login activity on your Amazon account.
+
+Please verify your account using the link below:
+
+https://amazon-account-check.example.com
+
+Failure to verify may temporarily restrict your account.
+
+Thank you,
+Amazon Support

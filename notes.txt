@@ -1,0 +1,9 @@
+Task 2 Notes
+
+Collected sample phishing and safe emails.
+
+Analyzed sender domains, links, urgency indicators, and social engineering techniques.
+
+Classified emails into Safe, Suspicious, and Phishing categories.
+
+Prepared awareness guidelines and final report.
